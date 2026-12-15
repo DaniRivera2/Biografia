@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Biografia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/biografia.css">
+</head>
+<body>
+    <header class="hero">
+        <h1>Mi Biografia</h1>
+        <p>Conoce mas acerca de mi</p>
+    </header>
+    <hr> 
+    <nav class="nav-bar">
+        <a class="nav-enlace" href="#datos">Datos</a>
+        <a class="nav-enlace" href="#intereses">Intereses</a>
+        <a class="nav-enlace" href="#curiosidades">Curiosidades</a>
+        <a class="nav-enlace" href="#contacto">Contacto</a>
+    </nav>
+    <main class="contenido">
+        <section id="datos" class="tarjeta tarjeta-ancha">
+            <h2>Datos Generales</h2>
+            <div class="tabla-scroll">
+                <table class="tabla-datos">
+                    <thead>
+                        <tr>
+                            <th>Foto</th>
+                            <th>Nombre</th>
+                            <th>Fecha de nacimiento</th>
+                            <th>Edad</th>
+                            <th>Altura</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <figure>
+                                    <img class="foto-perfil" src="Imgs/Foto Definitiva CV.png" alt="Foto de Perfil" width="200" height="300">
+                                    <figcaption>Foto de Daniel</figcaption>
+                                </figure>
+                            </td>
+                            <td>Daniel Rivera</td>
+                            <td>
+                                <abbr title="Fecha de nacimineto">21 de enero del 2003</abbr>
+                            </td>
+                            <td>23</td>
+                            <td>1,77</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>    
+        </section>
+        <aside id="intereses" class="tarjeta">
+            <h2>Intereses</h2>
+            <details>
+                <summary>Ver Intereses</summary>
+                <ol>
+                    <li>Futbol</li>
+                    <li>Musica</li>
+                    <li>Videojuegos</li>
+                    <li>Ver Peliculas</li>
+                </ol>
+            </details>
+            <img class="imagen" src="Imgs/intereses_futbol_musica_videojuegos_peliculas.png" alt="Futbol, musica, videojuegos y peliculas">
+        </aside>
+        <section id="curiosidades" class="tarjeta">
+            <h2>Curiosidades</h2>
+            <details>
+                <summary>Gustos/Disgustos</summary>
+                <ol>
+                    <li>No me gusta el desorden</li>
+                    <li>Me gusta el color Negro</li>
+                    <li>No me gusta el calor</li>
+                    <li>Me gusta la pizza</li>
+                </ol>
+            </details>
+            <img class="imagen" src="Imgs/gustos_y_disgustos_pizza_negro_calor_desorden.png" alt="Gustos y disgustos: pizza, negro, calor y desorden">
+        </section>
+        <section class="tarjeta tarjeta-ancha">
+            <h2>Aprendamos con el video</h2>
+            <iframe class="video" src="https://www.youtube.com/embed/4hVFtAovyBI?si=LW9Zf8XcMxgxKisa" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+        <section id="contacto" class="tarjeta tarjeta-ancha">
+            <h2>Contacto</h2>
+            <img src="Imgs/esquema_de_contacto_email_telefono.png" alt="" width="400" height="300">
+        </section>
+    </main>
+    <footer class="pie">
+        Daniel Rivera - Mi Biografia
+    </footer>
+</body>
+</html>

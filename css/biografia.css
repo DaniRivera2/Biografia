@@ -1,0 +1,255 @@
+/* =====================================================================
+   BIOGRAFIA - Daniel Rivera
+   Estilo sobrio: blanco, gris y negro con un verde de como acento.
+
+   UNIDADES DE MEDIDA USADAS 
+   Absolutas : px, cm, mm, in, pt, pc, Q
+   Relativas : %, em, rem, ex, ch, lh, vw, vh, vmin, vmax, fr
+   Otras     : s, ms (tiempo) y deg (angulo)
+
+   10 PROPIEDADES NUEVAS 
+   1 transition  2 transform  3 opacity  4 cursor  5 filter
+   6 object-fit  7 position (sticky)  8 letter-spacing
+   9 text-shadow 10 line-height
+   ===================================================================== */
+
+:root{
+    --negro: #181818;
+    --gris-oscuro: #3a3a3a;
+    --gris-claro: #e9e9e7;
+    --borde: #cfcfcc;
+    --blanco: #ffffff;
+    --acento: #2e9e5b;
+}
+
+/* UNIDAD: % -> 100% del tamano base del navegador (16px por defecto) */
+html{
+    font-size: 100%;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Barlow", sans-serif;
+    background-color: var(--gris-claro);
+    color: var(--negro);
+    font-size: 1.125rem;            
+    line-height: 1.6;               
+}
+
+/* ---------- ENCABEZADO ---------- */
+.hero{
+    background-color: var(--negro);
+    color: var(--blanco);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 40vh;                       
+    padding: 3vmax 10vw;                    
+    border-bottom: 2mm solid var(--acento); 
+}
+
+.hero h1{
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-weight: 700;
+    letter-spacing: 6Q;                     
+    text-shadow: 3px 3px 0 var(--acento);   
+}
+
+.hero p{
+    max-width: 40ch;                        
+    font-size: 1.25rem;
+    opacity: 0.8;                           
+}
+
+hr{
+    display: none;                          
+}
+
+/* ---------- NAVEGACION ---------- */
+.nav-bar{
+    position: s;                       
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: flex-start;
+    gap: 1pc;                               
+    background-color: var(--blanco);
+    padding: 0.5em 10vw;                    
+    border-bottom: 3px solid var(--borde);  
+}
+
+.nav-enlace{
+    color: var(--negro);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.4em 1em;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;                        
+    transition: color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+    
+}
+
+.nav-enlace:hover,
+.nav-enlace:focus-visible{
+    color: var(--acento);
+    border-bottom-color: var(--acento);
+    transform: translateY(-2px);            
+    outline: none;
+}
+
+/* ---------- CONTENIDO ---------- */
+.contenido{
+    display: grid;
+    grid-template-columns: 1fr 1fr;         
+    gap: 1cm;                               
+    max-width: 10in;                        
+    margin: 4vh auto;
+    padding-inline: 1em;
+}
+
+.tarjeta{
+    background-color: var(--blanco);
+    padding: 1cm;
+    border: 1px solid var(--borde);
+    border-top: 1mm solid var(--negro);
+    border-radius: 6px;
+}
+
+.tarjeta-ancha{
+    grid-column: 1 / -1;                   
+}
+
+.tarjeta h2{
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5ex;                  
+}
+
+/* ---------- TABLA ---------- */
+.tabla-scroll{
+    overflow-x: auto;
+}
+
+.tabla-datos{
+    width: 100%;                            
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.tabla-datos th{
+    font-size: 14pt;                        
+    background-color: var(--negro);
+    color: var(--blanco);
+}
+
+.tabla-datos th,
+.tabla-datos td{
+    padding: 0.75em;
+    border: 1px solid var(--borde);
+}
+
+/* ---------- FOTO DE PERFIL ---------- */
+.foto-perfil{
+    width: 25vmin;                          
+    min-width: 100px;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;                      
+    border-radius: 6px;
+    filter: grayscale(100%);                
+    transition: filter 0.5s ease, transform 500ms ease;   
+    cursor: pointer;
+}
+
+.foto-perfil:hover{
+    filter: grayscale(0%);
+    transform: scale(1.05) rotate(-2deg);   
+}
+
+figcaption{
+    margin-top: 0.5em;
+    color: var(--gris-oscuro);
+}
+
+/* ---------- LISTAS DESPLEGABLES ---------- */
+summary{
+    cursor: pointer;
+    font-weight: 600;
+    padding: 0.5em 0.75em;
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+summary:hover{
+    background-color: var(--negro);
+    color: var(--blanco);
+}
+
+ol{
+    padding-left: 2em;
+    margin-block: 1em;
+}
+
+li{
+    margin-block: 0.25lh;                   
+}
+
+/* ---------- IMAGENES Y VIDEO ---------- */
+.imagen{
+    display: block;
+    width: 100%;
+    max-width: 25rem;
+    height: auto;
+    margin: 1em auto 0;
+    border-radius: 6px;
+    opacity: 0.9;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.imagen:hover{
+    opacity: 1;
+    transform: scale(1.03);
+}
+
+.video{
+    display: block;
+    width: 100%;
+    max-width: 35rem;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    margin: 0 auto;
+    border: 0;
+    border-radius: 6px;
+}
+
+/* ---------- PIE DE PAGINA ---------- */
+.pie{
+    background-color: var(--negro);
+    color: var(--blanco);
+    text-align: center;
+    font-size: 12pt;
+    padding: 3vh 1em;
+    border-top: 2mm solid var(--acento);
+}
+
+/* ---------- RESPONSIVE Y ACCESIBILIDAD ---------- */
+@media (max-width: 48em){
+    .contenido{
+        grid-template-columns: 1fr;
+    }
+    .nav-bar{
+        flex-wrap: wrap;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    *{
+        transition: none !important;
+    }
+}
