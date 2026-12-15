@@ -238,18 +238,3 @@ li{
     border-top: 2mm solid var(--acento);
 }
 
-/* ---------- RESPONSIVE Y ACCESIBILIDAD ---------- */
-@media (max-width: 48em){
-    .contenido{
-        grid-template-columns: 1fr;
-    }
-    .nav-bar{
-        flex-wrap: wrap;
-    }
-}
-
-@media (prefers-reduced-motion: reduce){
-    *{
-        transition: none !important;
-    }
-}
